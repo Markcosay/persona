@@ -1,0 +1,103 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.log
+*.sqlite3
+*.db
+*.db-journal
+instance/
+.env
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Unit test / coverage reports
+.coverage
+.tox/
+.nox/
+pytest_cache/
+htmlcov/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
+# =========================
+# Node / Vite / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.vite/
+.vitest/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment variables
+*.env.local
+*.env.development
+*.env.production
+*.env.test
+
+# =========================
+# Frontend Frameworks
+# =========================
+.next/
+out/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# =========================
+# Logs & Temp
+# =========================
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+.tmp/
+.temp/
+
+# =========================
+# Redis / Database dumps
+# =========================
+dump.rdb
+*.sql
+*.sqlite
+
+# =========================
+# Project specific
+# =========================
+frontend/.vite/
+frontend/node_modules/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/instance/
